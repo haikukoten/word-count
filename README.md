@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Word Counter
+
+This is a lightweight, fast-loading web application similar to wordcounter.net, which serves as an online text editor and analysis tool. The site focuses on simplicity, performance, and user-friendliness, avoiding heavy dependencies or bloated code to ensure quick load times even on low-bandwidth connections.
+
+## Features
+
+- **Word and Character Count**: Automatically count and display the number of words, characters (with and without spaces), sentences, and paragraphs in real-time.
+- **Text Manipulation**: A suite of tools to remove spaces, convert text to uppercase, lowercase, title case, sentence case, toggle case, and invert case.
+- **Keyword Density**: Analyze and display the top 10 keywords with their frequency and density percentage.
+- **Reading and Speaking Time**: Estimate average reading and speaking time.
+- **Reading Level Indicator**: Use a simple formula (Flesch-Kincaid) to estimate the education level needed to understand the text.
+- **Find and Replace**: A tool to search for words/phrases and replace them.
+- **Text Statistics**: Show average word length, longest/shortest word, and unique word count.
+- **Copy to Clipboard**: Button to copy the edited text easily.
+- **Undo/Redo**: Basic undo/redo functionality.
+- **Import/Export**: Allow pasting from clipboard, uploading plain text files, and exporting as TXT.
+- **Dark Mode Toggle**: A simple switch for user preference.
+- **Blog**: A simple, file-based blog. Posts are written in Markdown and stored in the `_posts` directory.
 
 ## Getting Started
 
-First, run the development server:
+First, install the dependencies:
+
+```bash
+npm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The application can be easily deployed on [Vercel](https://vercel.com/), the platform from the creators of Next.js.
