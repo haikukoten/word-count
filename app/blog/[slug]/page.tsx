@@ -5,8 +5,9 @@ export async function generateStaticParams() {
   return paths;
 }
 
-export default async function PostPage({ params }: { params: { slug: string } }) {
-  const postData = await getPostData(params.slug);
+export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const postData = await getPostData(slug);
 
   return (
     <div className="flex flex-col items-center py-8 px-4">
